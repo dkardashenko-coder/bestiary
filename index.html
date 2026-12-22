@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Бестиарий земных наслаждений</title>
+<style>
+@font-face{font-family:book;src:url(400Regular.woff)}@font-face{font-family:book;font-weight:bold;src:url(700Bold.woff)}@font-face{font-family:book;font-style:italic;src:url(400Regular_Italic.woff)}
+*{box-sizing:border-box;text-shadow:none}body{margin:0;background:#170705;display:grid;place-items:center;min-height:100dvh;color:#30190e;font:22px book,serif}main{position:relative;width:min(100vw,146.29dvh);aspect-ratio:1400/957;overflow:hidden}article{width:1400px;height:957px;position:absolute;transform-origin:0 0;background:url(01.webp) center/100% 100%}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0}button:focus-visible,#rail:focus-visible{outline:2px solid #ae611c;outline-offset:-3px}
+#book{position:absolute;left:28px;top:129px;width:1344px;height:818px;filter:drop-shadow(0 8px 7px #100000)}
+nav{position:absolute;left:8px;top:22px;width:1384px;height:90px;display:flex;padding:0 61px;background:url(04.webp) center/782px 19px no-repeat,url(03.webp) center/100% 100%;color:#f3d9a3}
+nav button{flex:1;font:bold 34px book;line-height:1}
+nav [aria-pressed=true]{background:url(07.webp) center/214px 56px no-repeat}nav button:disabled{opacity:1;cursor:default;color:inherit;-webkit-text-fill-color:currentColor}
+section{position:absolute;text-align:center;top:207px;height:580px;width:482px;left:170px}#right{left:747px}
+h1,h2,p{margin:0}h1,h2{color:#781e16}h2{font-size:37px;line-height:43px}h1{font-size:62px;line-height:64px;white-space:nowrap}i{display:block;font-size:30px;line-height:34px}
+hr{margin:0 auto;width:222px;height:16px;border:0;background:url(14.webp) center/100% 100%}
+#list{position:absolute;top:62px;left:60px;width:399px;height:485px;overflow:auto;scrollbar-width:none;overscroll-behavior:contain}
+#list::-webkit-scrollbar{display:none}
+.row{width:100%;height:97px;display:flex;align-items:center;text-align:left;font-weight:bold;font-size:29px;line-height:1.04;gap:21px;padding:4px 7px 4px 12px}
+.row img{width:111px;height:86px;object-fit:contain;flex:none}.row span{max-width:245px}.row:hover,.row:focus-visible{background:linear-gradient(90deg,transparent,#a35e2022 14%,#a35e2022 85%,transparent)}
+.row[aria-pressed=true]{color:#ffefcf;background:url(selection.png) center/100% 100% no-repeat;padding-right:27px}
+.row[aria-pressed=true]::after{content:"";flex:none;margin-left:auto;width:20px;height:21px;background:url(mark.png) center/contain no-repeat}
+.row[aria-pressed=true] img{filter:drop-shadow(0 1px 2px #4e0e0780)}
+.row[aria-pressed=true]:focus-visible{outline-color:#ffdc91}
+#rail{position:absolute;top:10px;left:-9px;width:46px;height:570px;cursor:pointer;touch-action:none;background:url(Rail.webp) center/9px 100% no-repeat}#thumb{position:absolute;width:43px;height:45px;left:1px;pointer-events:none}
+#art{display:grid;place-items:center;margin:10px auto 4px;height:294px;width:436px;position:relative}#art img{width:100%;height:294px;object-fit:contain;display:block}
+#right hr{width:294px;height:21px}p{font-size:20px;line-height:1.04;margin:14px auto 0;width:434px;white-space:pre-line;text-wrap:pretty}
+#detail{color:#802618;font-style:italic;margin-top:8px;font-size:21px}#detail:hover{text-decoration:underline}
+#art .map{height:225px;width:415px;background-size:auto 100%;border:2px solid #965322;box-shadow:inset 0 0 16px #633705}
+#right.large #art,#right.large img{height:367px}#right.large p{display:none}
+@media(max-aspect-ratio:4/5){main{width:100vw;aspect-ratio:700/950}body{background:#200b08}article{width:700px;overflow:hidden}#book{left:25px}nav{width:695px;left:2px;padding:0 31px;background-size:392px 10px,100% 70%;background-repeat:no-repeat}nav button{font-size:19px}nav [aria-pressed=true]{background-size:120px 38px}#right{display:none}article.read #left{display:none}article.read #right{display:block;left:170px}#back{display:block!important;position:absolute;bottom:117px;left:260px;width:280px;color:#7a2216;font-size:24px;font-weight:bold}article:not(.read) #back{display:none!important}.row{font-size:31px}p{font-size:21px}#right{top:200px}#detail{margin-top:4px}}
+</style></head>
+<body><main><article><img id="book" src="02.webp" alt=""><nav aria-label="Разделы"></nav>
+<section id="left"><h2>Указатель</h2><hr><div id="rail" role="scrollbar" aria-label="Прокрутить указатель" tabindex="0" aria-controls="list" aria-valuemin="0" aria-valuemax="100"><img id="thumb" src="Thumb.webp" alt=""></div><div id="list"></div></section>
+<section id="right" aria-live="polite"><h1></h1><i></i><button id="art"></button><hr><p></p><button id="detail"></button></section>
+<button id="back" style="display:none">‹ К указателю</button></article></main>
+<script src="data.js"></script><script src="book.js?v=4"></script></body></html>
